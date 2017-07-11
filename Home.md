@@ -19,9 +19,10 @@ To discuss : https://github.com/contentacms/contenta_consumers/issues/1
 
 To discuss : To discuss : https://github.com/contentacms/contenta_consumers/issues/1
 
-## Library
+## JS Library to consume contenta CMS JSON-API
 
 To discuss : maybe we SHOULD try to all use and PR waterwheel library from acquia to centralize our efforts. This is the most advanced library to consume JSON API; but may not be possible for all consumers.
+see https://github.com/acquia/waterwheel.js/issues/60 and https://github.com/acquia/waterwheel.js/issues/58
 
 
 # Getting started with public JSON API
