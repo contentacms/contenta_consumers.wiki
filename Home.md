@@ -13,6 +13,11 @@ Consumers MUST use public JSON-API :  https://dev-contentacms.pantheonsite.io/ap
 
 ## Hosting
 
+To discuss : https://github.com/contentacms/contenta_consumers/issues/1
+
+## Consumers cache / services workers
+
+To discuss : To discuss : https://github.com/contentacms/contenta_consumers/issues/1
 
 # Getting started with public API
 
