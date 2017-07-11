@@ -19,7 +19,22 @@ To discuss : https://github.com/contentacms/contenta_consumers/issues/1
 
 To discuss : To discuss : https://github.com/contentacms/contenta_consumers/issues/1
 
-# Getting started with public API
+# Getting started with public JSON API
+
+## JS Useful libraries to request clients : 
+
+waterwheel : 
+https://github.com/acquia/waterwheel.js#json-api
+
+jsonapi-parse : resolve nicely included and relationships from JSON response object.
+https://www.npmjs.com/package/jsonapi-parse
+
+Subrequests : experimental for now but allows to create several json api requests in one single http request
+https://www.npmjs.com/package/d8-subrequests
+
+Transform an object to a json api query string, use this only if waterwheel is not a solution for you, because waterwheel do almost the same things with params :
+https://www.npmjs.com/package/d8-jsonapi-querystring
+
 
 ## endpoints
 Recipes:
