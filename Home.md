@@ -19,6 +19,11 @@ To discuss : https://github.com/contentacms/contenta_consumers/issues/1
 
 To discuss : To discuss : https://github.com/contentacms/contenta_consumers/issues/1
 
+## Library
+
+To discuss : maybe we SHOULD try to all use and PR waterwheel library from acquia to centralize our efforts. This is the most advanced library to consume JSON API; but may not be possible for all consumers.
+
+
 # Getting started with public JSON API
 
 ## JS Useful libraries to request clients : 
