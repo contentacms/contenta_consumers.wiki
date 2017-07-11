@@ -4,7 +4,7 @@ You will find informations about how consumers should be impletemented
 # Consumers implementation guidelines
 ## wireframes
 
-all wireframes are in this drupal issue. Consumers MUST implement those wireframes.
+Consumers MUST implement those wireframes :
 https://www.drupal.org/node/2818741#comment-12114776
 
 ## public API
