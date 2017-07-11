@@ -1,7 +1,7 @@
 Welcome to the contenta_consumers wiki!
 You will find informations about how consumers should be impletemented
 
-# Guidelines
+# Consumers implementation guidelines
 ## wireframes
 
 all wireframes are in this drupal issue. Consumers MUST implement those wireframes.
