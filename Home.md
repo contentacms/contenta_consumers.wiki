@@ -9,7 +9,7 @@ https://www.drupal.org/node/2818741#comment-12114776
 
 ## public API
 
-Consumers MUST use public JSON-API :  https://dev-contentacms.pantheonsite.io/api/
+Consumers may use public JSON-API :  https://dev-contentacms.pantheonsite.io/api/
 
 ## Hosting
 
