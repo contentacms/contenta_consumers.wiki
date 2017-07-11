@@ -44,7 +44,7 @@ Transform an object to a json api query string, use this only if waterwheel is n
 https://www.npmjs.com/package/d8-jsonapi-querystring
 
 
-## endpoints
+## API endpoints
 Recipes:
 https://dev-contentacms.pantheonsite.io/api/recipes
 
