@@ -12,7 +12,7 @@ https://www.drupal.org/node/2818741#comment-12114776
 
 Consumers are free to choose tools which fits best their projects concerning those points; because there is a wide variety of consumers with sometime very different needs.
 
-If you need an host with node.js support, you may consider [Heroku](https://dashboard.heroku.com/login) or [now](https://zeit.co/now) free plans.
+If you need hosting with node.js support, you may consider [Heroku](https://dashboard.heroku.com/login) or [now](https://zeit.co/now) free plans.
 
 ## public API
 
