@@ -2,22 +2,19 @@ Welcome to the contenta_consumers wiki!
 You will find informations about how consumers should be impletemented
 
 # Consumers implementation guidelines
+
 ## wireframes
 
 Consumers MUST implement those wireframes :
 https://www.drupal.org/node/2818741#comment-12114776
 
+## Hosting, CSS & html, Urls structure, Models, Architecture, Cache, Service workers etc ...
+
+Consumers are free to choose tools which fits best their projects concerning those points; because there is a wide variety of consumers with sometime very different needs.
+
 ## public API
 
 Consumers may use public JSON-API :  https://dev-contentacms.pantheonsite.io/api/
-
-## Hosting
-
-To discuss : https://github.com/contentacms/contenta_consumers/issues/1
-
-## Consumers cache / services workers
-
-To discuss : To discuss : https://github.com/contentacms/contenta_consumers/issues/1
 
 ## JS Library to consume contenta CMS JSON-API
 
